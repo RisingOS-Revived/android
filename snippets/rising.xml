@@ -53,6 +53,7 @@
   <project path="frameworks/libs/systemui" name="android_frameworks_libs_systemui" groups="pdk-cw-fs,pdk-fs,sysui-studio" remote="rising" />
   <project path="frameworks/native" name="android_frameworks_native" groups="pdk" remote="rising" />
   <project path="frameworks/opt/net/wifi" name="android_frameworks_opt_net_wifi" groups="pdk,sysui-studio" remote="rising" />
+  <project path="frameworks/opt/slimrecent" name="frameworks_opt_slimrecent" revision="rr-17.0" remote="rising" />
   <project path="frameworks/opt/telephony" name="android_frameworks_opt_telephony" groups="pdk,sysui-studio" remote="rising" />
 
   <!-- Hardware -->
