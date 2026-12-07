@@ -24,6 +24,17 @@ repo sync -c --no-clone-bundle --optimized-fetch --prune --force-sync -j$(nproc 
 
 Preparing device for building risingOS
 ---------------
+**Optional battery design capacity**
+
+Set this in the device product makefile before inheriting the common product
+configuration. Use the device's design capacity as a positive integer in mAh.
+If omitted or invalid, Settings uses the device-reported design capacity, then
+the power profile. This value does not measure current battery health.
+
+```make
+RISING_BATTERY_CAPACITY := 5200
+```
+
 **Inherit LineageOS Vendor stuff**
 ```bash
 $(call inherit-product, vendor/lineage/config/common_full_phone.mk)
