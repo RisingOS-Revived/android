@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+
+  <remote  name="synk"
+           fetch="https://github.com/Synkaeon"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/cnb" />
+
+  <remote  name="atelier"
+           fetch="https://github.com/Atelier-AOSP"
+           sync-c="true"
+           sync-j="4"
+           revision="refs/heads/cp4a" />
+
+  <!-- Build -->
+  <project path="build/blueprint" name="build_blueprint" groups="pdk,tradefed" remote="synk" />
+
+  <!-- Device -->
+  <project path="device/generic/goldfish" name="device_generic_goldfish" groups="pdk" remote="synk" />
+
+  <!-- External -->
+  <project path="external/rust/crates/openssl" name="external_rust_crates_openssl" groups="pdk" remote="synk" />
+
+  <!-- Hardware -->
+  <project path="hardware/google/pixel" name="hardware_google_pixel" groups="generic_fs,pixel,pdk-gs-arm,pdk-gs-imgtec,pdk-desktop" remote="synk" />
+  <project path="hardware/lineage/compat" name="hardware_lineage_compat" remote="synk" />
+  <project path="hardware/lineage/interfaces" name="hardware_lineage_interfaces" remote="synk" />
+  <project path="hardware/qcom-caf/sm8150/display" name="hardware_qcom_display" groups="qcom" remote="synk" revision="cnb-caf-sm8150" />
+  <project path="hardware/qcom-caf/sm8450-6.6/display/core" name="vendor_qcom_opensource_display-core" groups="qcom" remote="synk" revision="cnb-caf-sm8450-6.6" />
+  <project path="hardware/qcom-caf/thermal" name="hardware_qcom_thermal" groups="qcom,kaanapali-vendor" remote="synk" />
+
+  <!-- Kernel -->
+  <project path="kernel/configs" name="kernel_configs" groups="vts,pdk" remote="synk" />
+
+  <!-- Packages -->
+  <project path="packages/apps/DocumentsUI" name="packages_apps_DocumentsUI" groups="pdk-cw-fs,pdk-fs" remote="synk" />
+  <project path="packages/apps/Messaging" name="packages_apps_Messaging" groups="pdk-fs" remote="synk" />
+  <project path="packages/apps/Stk" name="packages_apps_Stk" groups="apps_stk,pdk-fs" remote="synk" />
+  <project path="packages/apps/SystemUIClocks" name="packages_apps_SystemUIClocks" remote="synk" />
+  <project path="packages/apps/TvSettings" name="packages_apps_TvSettings" groups="pdk-fs,pdk-cw-tvc" remote="synk" />
+  <project path="packages/modules/Connectivity" name="packages_modules_Connectivity" groups="pdk-cw-fs,pdk-fs" remote="synk" />
+  <project path="packages/modules/Nfc" name="packages_modules_Nfc" groups="pdk-cw-fs,pdk-fs" remote="synk" />
+  <project path="packages/modules/common" name="packages_modules_common" groups="pdk-cw-fs,pdk-fs" remote="synk" />
+  <project path="packages/providers/MediaProvider" name="packages_providers_MediaProvider" groups="pdk-cw-fs,pdk-fs" remote="synk" />
+  <project path="packages/providers/TelephonyProvider" name="packages_providers_TelephonyProvider" groups="pdk-cw-fs,pdk-fs" remote="synk" />
+  <project path="packages/resources/apps" name="packages_resources_apps" remote="synk" />
+
+  <!-- Sepolicy -->
+  <project path="device/qcom/sepolicy_vndr/sm8850" name="device_qcom_sepolicy_vndr" groups="qcom,kaanapali-vendor" remote="synk" revision="cnb-caf-sm8850" />
+
+  <!-- System -->
+  <project path="system/fs/fs_mgr" name="system_fs_fs_mgr" groups="pdk" remote="synk" />
+  <project path="system/libhwbinder" name="system_libhwbinder" groups="pdk" remote="synk" />
+  <project path="system/media" name="system_media" groups="pdk" remote="synk" />
+  <project path="system/memory/libdmabufheap" name="system_memory_libdmabufheap" groups="pdk" remote="synk" />
+  <project path="system/memory/libmeminfo" name="system_memory_libmeminfo" groups="pdk" remote="synk" />
+  <project path="system/netd" name="system_netd" groups="pdk" remote="synk" />
+  <project path="system/security" name="system_security" groups="pdk" remote="synk" />
+  <project path="system/update_engine" name="system_update_engine" groups="pdk" remote="synk" />
+  <project path="system/vold" name="system_vold" groups="pdk" remote="synk" />
+
+  <!-- Vendor -->
+  <project path="vendor/gms-mosey" name="vendor_gms-mosey" remote="synk" />
+  <project path="vendor/google/interfaces" name="vendor_google_interfaces" remote="atelier" />
+  <project path="vendor/google/libraries" name="vendor_google_libraries" remote="atelier" />
+  <project path="vendor/qcom/opensource/vibrator" name="vendor_qcom_opensource_vibrator" groups="qcom,kaanapali-vendor" remote="synk" />
+  <project path="vendor/unbundled_google/libraries" name="vendor_unbundled_google_libraries" remote="atelier" />
+  <project path="vendor/unbundled_google/libs/AndroidNextEffects" name="vendor_unbundled_google_libs_AndroidNextEffects" remote="atelier" />
+</manifest>
